@@ -1,0 +1,65 @@
+@font-face {
+  font-family: 'Rajdhani-Bold';
+  src: url('../assets/fonts/Rajdhani-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Rajdhani-Light';
+  src: url('../assets/fonts/Rajdhani-Light.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Rajdhani-Medium';
+  src: url('../assets/fonts/Rajdhani-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Rajdhani-Regular';
+  src: url('../assets/fonts/Rajdhani-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Rajdhani-SemiBold';
+  src: url('../assets/fonts/Rajdhani-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ShareTechMono-Regular';
+  src: url('../assets/fonts/ShareTechMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-radjhani-bold {
+  font-family: 'Rajdhani-Bold', monospace;
+}
+
+.font-radjhani-light {
+  font-family: 'Rajdhani-Light', monospace;
+}
+
+.font-radjhani-medium {
+  font-family: 'Rajdhani-Medium', monospace;
+}
+
+.font-radjhani-regular {
+  font-family: 'Rajdhani-Regular', monospace;
+}
+
+.font-radjhani-semibold {
+  font-family: 'Rajdhani-SemiBold', monospace;
+}
+
+.font-sharetechmono {
+  font-family: 'ShareTechMono-Regular', monospace;
+}

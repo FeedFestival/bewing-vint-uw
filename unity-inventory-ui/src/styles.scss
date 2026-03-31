@@ -1,0 +1,85 @@
+@import './styles/fonts.scss';
+
+:root {
+  --polka-bg-image: radial-gradient(rgb(24, 24, 24) 10%, transparent 16.4%);
+  --polka-bg-position: 8px 8px;
+  --polka-bg-size: 16px 16px;
+  --polka-bg-color: rgb(18, 18, 18);
+
+  /* Cyberpunk */
+  --body-bg-color: linear-gradient(
+    164deg,
+    rgba(56, 26, 51, 1) 0%,
+    rgba(82, 17, 20, 1) 32%,
+    rgba(26, 25, 29, 1) 100%
+  );
+
+  --color-bg--300: #1e181e;
+  --color-bg--500: #191a1e;
+  --color-primary--500: #e8615a;
+  --color-primary--600: #9c3230;
+  --color-primary-black: #0e0e18;
+  --color-primary-red: #710000;
+  --color-primary-yellow: #fdf500;
+  --color-primary-green: #1ac5b0;
+  --color-primary-blue: #37ebf3;
+  --color-primary-purple: #930d B;
+  --color-primary-pink1: #e455ae;
+  --color-primary-pink2: #cb1dcd;
+  --color-primary-silver: #d1c5c0;
+  --color-secondary-blue: #37ebf360;
+  --font-primary: 'Rajdhani', sans-serif;
+  --font-secondary: 'VT323', monospace;
+  --color-green: #1ac5b0;
+  --ui-glow: 0 0 5px var(--color-primary--500);
+  --ui-glow-borders--500: 0 0 3px var(--color-primary--500);
+  --ui-glow-color: currentcolor;
+  --ui-glow-text: -9px -6px 40px var(--ui-glow-color);
+  --ui-glow-text--dimmed: -9px -6px 40px var(--ui-glow-color);
+  --ui-elevation--1: 2px 2px 0 rgba(0, 0, 0, 0.8);
+  --ui-notch-amount: 1rem;
+  --ui-notch-hypotenuse: 22.627416px;
+  --ui-notch-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - var(--ui-notch-amount) + 2px),
+    calc(100% - var(--ui-notch-amount) + 2px) 100%,
+    0 100%
+  );
+  --ui-notch-path-r: polygon(
+    100% 0,
+    100% 100%,
+    calc(var(--ui-notch-amount) - 2px) 100%,
+    0 calc(100% - var(--ui-notch-amount) + 2px),
+    0 0
+  );
+}
+
+body {
+  font-family: 'Rajdhani-Medium', monospace;
+  font-size: 14px;
+  user-select: none;
+
+  color: var(--color-primary--500);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+
+  background: #381a33;
+  background: var(--body-bg-color);
+
+  app-root {
+        display: flex;
+    flex-direction: column;
+  }
+}
+
+.polka-background {
+  background-image: var(--polka-bg-image);
+  background-position: var(--polka-bg-position);
+  background-size: var(--polka-bg-size);
+  background-color: var(--polka-bg-color);
+}

@@ -1,0 +1,130 @@
+import { colorSchemeLight } from './semantic-color-scheme-light';
+
+export const colorScheme = {
+  light: colorSchemeLight,
+  dark: {
+    surface: {
+      0: '#ffffff',
+      50: '#fafafa',
+      100: '#f4f4f5',
+      200: '#e4e4e7',
+      300: '#d4d4d8',
+      400: '#a1a1aa',
+      500: '#71717a',
+      600: '#52525b',
+      700: '#3f3f46',
+      800: '#27272a',
+      900: '#1e181e',
+      950: '#09090b',
+    },
+    primary: {
+      color: '{primary.400}',
+      contrastColor: '{surface.950}',
+      hoverColor: '{primary.400}',
+      activeColor: '{primary.300}',
+    },
+    highlight: {
+      background: '{primary.500}',
+      focusBackground: '{primary.400}',
+      color: '{surface.950}',
+      focusColor: '{surface.950}',
+    },
+    mask: {
+      background: 'rgba(0,0,0,0.6)',
+      color: '{surface.200}',
+    },
+    formField: {
+      background: '{surface.950}',
+      disabledBackground: '{surface.700}',
+      filledBackground: '{surface.800}',
+      filledHoverBackground: '{surface.800}',
+      filledFocusBackground: '{surface.800}',
+      borderColor: '{surface.500}',
+      hoverBorderColor: '{surface.500}',
+      focusBorderColor: '{surface.500}',
+      invalidBorderColor: '{red.400}',
+      color: '{surface.0}',
+      disabledColor: '{surface.400}',
+      placeholderColor: '{surface.400}',
+      invalidPlaceholderColor: '{red.400}',
+      floatLabelColor: '{surface.400}',
+      floatLabelFocusColor: '{primary.color}',
+      floatLabelActiveColor: '{surface.400}',
+      floatLabelInvalidColor: '{form.field.invalid.placeholder.color}',
+      iconColor: '{surface.0}',
+      shadow: 'none',
+    },
+    text: {
+      color: '{surface.0}',
+      hoverColor: '{surface.0}',
+      mutedColor: '{surface.400}',
+      hoverMutedColor: '{surface.300}',
+    },
+    content: {
+      background: '{surface.900}',
+      hoverBackground: '{surface.700}',
+      borderColor: '{surface.500}',
+      color: '{text.color}',
+      hoverColor: '{text.hover.color}',
+    },
+    overlay: {
+      select: {
+        background: '{surface.900}',
+        borderColor: '{surface.700}',
+        color: '{text.color}',
+      },
+      popover: {
+        background: '{surface.900}',
+        borderColor: '{surface.700}',
+        color: '{text.color}',
+      },
+      modal: {
+        background: '{surface.900}',
+        borderColor: '{surface.700}',
+        color: '{text.color}',
+      },
+    },
+    list: {
+      option: {
+        focusBackground: '{surface.700}',
+        selectedBackground: '{highlight.background}',
+        selectedFocusBackground: '{highlight.focus.background}',
+        color: '{text.color}',
+        focusColor: '{text.hover.color}',
+        selectedColor: '{highlight.color}',
+        selectedFocusColor: '{highlight.focus.color}',
+        icon: {
+          color: '{text.muted.color}',
+          focusColor: '{text.hover.muted.color}',
+        },
+      },
+      optionGroup: {
+        background: 'transparent',
+        color: '{text.color}',
+      },
+    },
+    navigation: {
+      item: {
+        focusBackground: '{primary.color}',
+        activeBackground: '{surface.700}',
+        color: '{text.color}',
+        focusColor: '{primary.contrast.color}',
+        activeColor: '{text.color}',
+        icon: {
+          color: '{text.muted.color}',
+          focusColor: '{primary.contrast.color}',
+          activeColor: '{text.hover.muted.color}',
+        },
+      },
+      submenuLabel: {
+        background: 'transparent',
+        color: '{text.color}',
+      },
+      submenuIcon: {
+        color: '{text.muted.color}',
+        focusColor: '{primary.contrast.color}',
+        activeColor: '{text.hover.muted.color}',
+      },
+    },
+  },
+};
