@@ -14,6 +14,23 @@ export const cardCss = () => {
       letter-spacing: 0.035rem;
       text-shadow: var(--ui-glow-text);
       text-transform: uppercase;
+
+      padding-top: var(--p-card-body-padding);
+
+      > h1, h2, h3, h4, h5, h6 {
+        margin-top: 0;
+        padding-left: var(--p-card-body-padding);
+      }
+    }
+
+    .p-card-body {
+      padding-top: 0;
+    }
+  }
+
+  .p-card.p-0 {
+    .p-card-body {
+      padding: 0;
     }
   }
 

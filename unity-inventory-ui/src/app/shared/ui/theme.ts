@@ -627,11 +627,11 @@ export const MyPreset = definePreset(Aura, {
     },
     button: {
       root: {
-        borderRadius: '{form.field.border.radius}',
+        borderRadius: '0',
         roundedBorderRadius: '2rem',
         gap: '0.5rem',
-        paddingX: '{form.field.padding.x}',
-        paddingY: '{form.field.padding.y}',
+        paddingX: '2rem',
+        paddingY: '0.5rem',
         iconOnlyWidth: '2.5rem',
         sm: {
           fontSize: '{form.field.sm.font.size}',
@@ -644,7 +644,7 @@ export const MyPreset = definePreset(Aura, {
           paddingY: '{form.field.lg.padding.y}',
         },
         label: {
-          fontWeight: '700',
+          fontWeight: '400',
         },
         raisedShadow:
           '0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12)',
@@ -1016,13 +1016,13 @@ export const MyPreset = definePreset(Aura, {
             primary: {
               hoverBackground: 'color-mix(in srgb, {primary.color}, transparent 96%)',
               activeBackground: 'color-mix(in srgb, {primary.color}, transparent 84%)',
-              borderColor: '{primary.color}',
-              color: '{primary.color}',
+              borderColor: 'var(--color-primary--600)',
+              color: 'var(--color-primary--500)',
             },
             secondary: {
               hoverBackground: 'rgba(255,255,255,0.04)',
               activeBackground: 'rgba(255,255,255,0.16)',
-              borderColor: '{surface.400}',
+              borderColor: 'var(--color-primary--600)',
               color: '{surface.400}',
             },
             success: {
@@ -1271,6 +1271,7 @@ export const MyPreset = definePreset(Aura, {
         shadow: 'none',
       },
       body: {
+        // padding: '0 1.25rem 1.25rem 1.25rem',
         padding: '1.25rem',
         gap: '0.5rem',
       },
@@ -1660,22 +1661,22 @@ export const MyPreset = definePreset(Aura, {
         transitionDuration: '{transition.duration}',
       },
       header: {
-        background: '{content.background}',
-        borderColor: '{datatable.border.color}',
+        background: 'none',
+        borderColor: 'transparent',
         color: '{content.color}',
-        borderWidth: '1px 0 1px 0',
-        padding: '0.75rem 1rem',
+        borderWidth: '0',
+        padding: '1rem',
       },
       headerCell: {
-        background: 'var(--p-surface-100)',
-        hoverBackground: '{content.hover.background}',
-        selectedBackground: '{highlight.background}',
-        borderColor: '{datatable.border.color}',
-        color: '{content.color}',
-        hoverColor: '{content.hover.color}',
-        selectedColor: '{highlight.color}',
+        background: 'none',
+        hoverBackground: 'none',
+        selectedBackground: 'none',
+        borderColor: 'transparent',
+        color: 'var(--color-primary-blue)',
+        hoverColor: 'var(--color-primary-blue)',
+        selectedColor: 'var(--color-primary-blue)',
         gap: '0.5rem',
-        padding: '0.75rem 1rem',
+        padding: '1rem 1rem',
         focusRing: {
           width: '{focus.ring.width}',
           style: '{focus.ring.style}',
@@ -1683,17 +1684,20 @@ export const MyPreset = definePreset(Aura, {
           offset: '-1px',
           shadow: '{focus.ring.shadow}',
         },
+        sm: {
+          padding: '0.5rem 0.5rem',
+        },
       },
       columnTitle: {
         fontWeight: '700',
       },
       row: {
-        background: '{content.background}',
-        hoverBackground: '{content.hover.background}',
-        selectedBackground: '{highlight.background}',
+        background: 'none',
+        hoverBackground: 'none',
+        selectedBackground: 'none',
         color: '{content.color}',
         hoverColor: '{content.hover.color}',
-        selectedColor: 'var(--text-color-default)',
+        selectedColor: 'var(--color-primary-green)',
         focusRing: {
           width: '{focus.ring.width}',
           style: '{focus.ring.style}',
@@ -1703,10 +1707,9 @@ export const MyPreset = definePreset(Aura, {
         },
       },
       bodyCell: {
-        borderColor: '{datatable.border.color}',
-        padding: '0.75rem 1rem',
+        padding: '0.25rem 1rem',
         sm: {
-          padding: '0.375rem 0.5rem',
+          padding: '0.15rem 0.5rem',
         },
       },
       footerCell: {
@@ -1728,7 +1731,9 @@ export const MyPreset = definePreset(Aura, {
       dropPoint: {
         color: '{primary.color}',
       },
-      //   columnResizerWidth: '0.5rem',
+      columnResizer: {
+        width: '0.5rem',
+      },
       resizeIndicator: {
         width: '1px',
         color: '{primary.color}',
@@ -1815,6 +1820,7 @@ export const MyPreset = definePreset(Aura, {
           },
           bodyCell: {
             selectedBorderColor: '{primary.100}',
+            borderColor: 'none',
           },
         },
         dark: {
@@ -1826,6 +1832,7 @@ export const MyPreset = definePreset(Aura, {
           },
           bodyCell: {
             selectedBorderColor: '{primary.900}',
+            borderColor: 'none',
           },
         },
       },
@@ -1856,10 +1863,12 @@ export const MyPreset = definePreset(Aura, {
     },
     divider: {
       root: {
-        borderColor: '{content.border.color}',
+        // borderColor: '{content.border.color}',
+        borderColor: 'var(--color-primary--500)',
       },
       content: {
-        background: '{content.background}',
+        // background: '{content.background}',
+        background: 'var(--color-primary--500)',
         color: '{text.color}',
       },
       horizontal: {

@@ -1,44 +1,110 @@
-<div class="grid m-0">
-  <div class="col-6"></div>
-  <div class="col-6 p-0">
-    <div class="grid flex-column m-0 p-3 gap-3">
-      <p-card header="Rajdhani Bold" class="cyberpunk font-radjhani-bold">
+<div class="grid-nogutter flex">
+  <p-scrollpanel
+    class="col-6 pl-3 py-3"
+    [style]="{ height: '100vh' }"
+  >
+    <p-divider>Misc</p-divider>
+
+    <app-inventory-list class="py-3"></app-inventory-list>
+
+    <p-divider>Weapon</p-divider>
+
+    <p-card class="cyberpunk p-0">
+      <div class="mt-1 mb-3">
+        <app-weapon-inventory-list></app-weapon-inventory-list>
+      </div>
+    </p-card>
+
+    <p-divider>Apparel</p-divider>
+
+    <p-card class="cyberpunk p-0">
+      <div class="mt-1 mb-3">
+        <app-apparel-inventory-list></app-apparel-inventory-list>
+      </div>
+    </p-card>
+
+    <div class="flex py-3 gap-3">
+      <p-button
+        label="Primary"
+        variant="outlined"
+      />
+      <p-button
+        label="Secondary"
+        variant="outlined"
+        severity="secondary"
+      />
+    </div>
+  </p-scrollpanel>
+
+  <p-scrollpanel
+    class="col-6"
+    [style]="{ height: '100vh' }"
+  >
+    <div class="grid-nogutter flex-column m-0 p-3 gap-3">
+      <app-inventory-dashboard></app-inventory-dashboard>
+
+      <p-card
+        header="Rajdhani Bold"
+        class="cyberpunk font-radjhani-bold"
+      >
         <p class="m-0">
-          Strong emphasis; main headings, key actions, alerts. Avoid overuse to maintain hierarchy.
+          Strong emphasis; main headings, key actions, alerts. Avoid overuse to
+          maintain hierarchy.
         </p>
       </p-card>
 
       <p-card class="section font-radjhani-semibold">
         <ng-template #header>
-          Rajdhani SemiBold
-          <div class="delimiter2 my-4"></div>
+          <h3>Rajdhani SemiBold</h3>
+          <p-divider />
         </ng-template>
 
-        <p class="m-0">Highlighted elements; important labels, section headers, subheadings.</p>
-      </p-card>
-
-      <p-card header="Rajdhani Medium" class="font-radjhani-medium polka-background">
         <p class="m-0">
-          Secondary emphasis; slightly stronger than regular, good for labels, menu items, small
-          buttons.
+          Highlighted elements; important labels, section headers, subheadings.
         </p>
       </p-card>
 
-      <p-card header="Rajdhani Regular" class="font-radjhani-regular">
+      <p-divider>Divider</p-divider>
+
+      <p-card
+        header="Rajdhani Medium"
+        class="font-radjhani-medium polka-background"
+      >
         <p class="m-0">
-          Body text, paragraph content, descriptions. Provides a neutral readable base.
+          Secondary emphasis; slightly stronger than regular, good for labels,
+          menu items, small buttons.
         </p>
       </p-card>
 
-      <p-card header="Rajdhani Light" class="font-radjhani-light">
-        <p class="m-0">Subtle secondary info, placeholders, footnotes, or minor UI elements.</p>
+      <p-card class="font-radjhani-regular">
+        <ng-template #title>Rajdhani Regular</ng-template>
+        <p class="m-0">
+          Body text, paragraph content, descriptions. Provides a neutral
+          readable base.
+        </p>
       </p-card>
 
-      <p-card header="Shared Tech Mono" class="font-sharetechmono">
+      <p-card class="section font-radjhani-light">
+        <ng-template #title>
+          Rajdhani Light
+          <p-divider />
+        </ng-template>
         <p class="m-0">
-          Monospace needs: code snippets, debug info, inventory IDs, technical content.
+          Subtle secondary info, placeholders, footnotes, or minor UI elements.
+        </p>
+      </p-card>
+
+      <p-divider class="dvd2">Strong Divide</p-divider>
+
+      <p-card
+        header="Shared Tech Mono"
+        class="cyberpunk font-sharetechmono"
+      >
+        <p class="m-0">
+          Monospace needs: code snippets, debug info, inventory IDs, technical
+          content.
         </p>
       </p-card>
     </div>
-  </div>
+  </p-scrollpanel>
 </div>

@@ -1,0 +1,32 @@
+<div class="flex flex-row mb-3 gap-3">
+  <div class="flex-1 pl-0">
+    <div class="p-3 cyberpunk-border">Inventory Equipped</div>
+  </div>
+
+  <div class="flex flex-row p-3 gap-3 cyberpunk-border cyberpunk-background">
+    <div class="inventory-space-info">Inventory Space</div>
+
+    <div
+      #inventorySpace
+      class="matrix-container"
+    >
+      @for (xIt of matrix; track $index) {
+      <div class="flex flex-row">
+        @for (it of xIt; track $index) {
+        <div
+          class="flex flex-column inventory-square"
+          [style.height.px]="squareSize"
+          [style.width.px]="squareSize"
+          [style.padding.px]="squarePadding"
+        >
+          <div
+            class="square-fill"
+            [ngClass]="it.class"
+          ></div>
+        </div>
+        }
+      </div>
+      }
+    </div>
+  </div>
+</div>

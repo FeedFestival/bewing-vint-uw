@@ -1,0 +1,31 @@
+$freespace-color: #2d1f2d;
+$avalable-color: #223c3d;
+$matrix-width: 8vw;
+
+.inventory-space-info {
+  flex: 1;
+}
+
+.matrix-container {
+  width: $matrix-width;
+  flex: 0 $matrix-width;
+}
+
+.inventory-square {
+  .square-fill {
+    height: 100%;
+    width: 100%;
+
+    &:not(.available), &:not(.used) {
+      background: $freespace-color;
+    }
+
+    &.available {
+      background: $avalable-color;
+    }
+
+    &.used {
+      background: var(--color-primary--600);
+    }
+  }
+}

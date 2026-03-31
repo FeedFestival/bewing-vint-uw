@@ -55,7 +55,7 @@ export const colorScheme = {
       shadow: 'none',
     },
     text: {
-      color: '{surface.0}',
+      color: 'var(--color-primary-silver)',
       hoverColor: '{surface.0}',
       mutedColor: '{surface.400}',
       hoverMutedColor: '{surface.300}',
